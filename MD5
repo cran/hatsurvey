@@ -1,0 +1,7 @@
+6380d4970cbec919f3cde2c52dec7f9e *DESCRIPTION
+df390c53434517b304ac5db487184641 *NAMESPACE
+f7eb0cc56bc2c3aa8181c62775ee98c7 *R/datause.R
+092ef3fe2434359e3a4850e7d4325d31 *R/hatsurvey.R
+8bc425eef18be177dd81be1845f88562 *data/datause.rda
+07d3147b9e6a01317de47fedccfe08da *man/datause.Rd
+df3193178fc8b945ace54b7317c50da2 *man/hatsurvey.Rd
